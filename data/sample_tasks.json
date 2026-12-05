@@ -1,0 +1,211 @@
+[
+  {
+    "id": "TSK-0001",
+    "title": "Finish capstone report",
+    "description": "Write final report and include charts",
+    "category": "Study",
+    "priority": "High",
+    "status": "Completed",
+    "created_at": "2026-11-25T21:26:24",
+    "due_date": "2026-12-03",
+    "completed_at": "2026-12-02T21:26:24",
+    "estimated_minutes": 180,
+    "actual_minutes": 210,
+    "tags": [
+      "capstone",
+      "deadline"
+    ],
+    "notes": "Submitted draft"
+  },
+  {
+    "id": "TSK-0002",
+    "title": "Prepare exam revision plan",
+    "description": "Plan chapters for DBMS exam",
+    "category": "Study",
+    "priority": "Critical",
+    "status": "In Progress",
+    "created_at": "2026-11-30T21:26:24",
+    "due_date": "2026-12-07",
+    "completed_at": null,
+    "estimated_minutes": 120,
+    "actual_minutes": 45,
+    "tags": [
+      "exam",
+      "study"
+    ],
+    "notes": "Focus on SQL"
+  },
+  {
+    "id": "TSK-0003",
+    "title": "Pay electricity bill",
+    "description": "Pay monthly utility bill online",
+    "category": "Finance",
+    "priority": "High",
+    "status": "Completed",
+    "created_at": "2026-11-28T21:26:24",
+    "due_date": "2026-12-01",
+    "completed_at": "2026-11-30T21:26:24",
+    "estimated_minutes": 20,
+    "actual_minutes": 15,
+    "tags": [
+      "bill",
+      "urgent"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "TSK-0004",
+    "title": "Gym workout",
+    "description": "Strength training session",
+    "category": "Health",
+    "priority": "Medium",
+    "status": "Pending",
+    "created_at": "2026-12-04T21:26:24",
+    "due_date": "2026-12-06",
+    "completed_at": null,
+    "estimated_minutes": 60,
+    "actual_minutes": null,
+    "tags": [
+      "fitness"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "TSK-0005",
+    "title": "Update resume",
+    "description": "Add project and skills",
+    "category": "Work",
+    "priority": "Medium",
+    "status": "Completed",
+    "created_at": "2026-11-23T21:26:24",
+    "due_date": "2026-11-29",
+    "completed_at": "2026-11-29T21:26:24",
+    "estimated_minutes": 90,
+    "actual_minutes": 80,
+    "tags": [
+      "career"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "TSK-0006",
+    "title": "Buy groceries",
+    "description": "Weekly groceries and fruits",
+    "category": "Errands",
+    "priority": "Low",
+    "status": "Pending",
+    "created_at": "2026-12-03T21:26:24",
+    "due_date": "2026-12-04",
+    "completed_at": null,
+    "estimated_minutes": 45,
+    "actual_minutes": null,
+    "tags": [
+      "home"
+    ],
+    "notes": "Overdue example"
+  },
+  {
+    "id": "TSK-0007",
+    "title": "Client presentation",
+    "description": "Prepare slides for client meeting",
+    "category": "Work",
+    "priority": "Critical",
+    "status": "Completed",
+    "created_at": "2026-11-26T21:26:24",
+    "due_date": "2026-12-04",
+    "completed_at": "2026-12-03T21:26:24",
+    "estimated_minutes": 150,
+    "actual_minutes": 170,
+    "tags": [
+      "client",
+      "presentation"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "TSK-0008",
+    "title": "Read Python Pandas docs",
+    "description": "Learn groupby and plotting",
+    "category": "Study",
+    "priority": "Low",
+    "status": "Completed",
+    "created_at": "2026-11-21T21:26:24",
+    "due_date": "2026-11-27",
+    "completed_at": "2026-11-26T21:26:24",
+    "estimated_minutes": 60,
+    "actual_minutes": 50,
+    "tags": [
+      "python"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "TSK-0009",
+    "title": "Doctor appointment",
+    "description": "Routine health checkup",
+    "category": "Health",
+    "priority": "High",
+    "status": "Pending",
+    "created_at": "2026-12-02T21:26:24",
+    "due_date": "2026-12-08",
+    "completed_at": null,
+    "estimated_minutes": 90,
+    "actual_minutes": null,
+    "tags": [
+      "health"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "TSK-0010",
+    "title": "Backup laptop files",
+    "description": "Backup documents to drive",
+    "category": "Personal",
+    "priority": "Medium",
+    "status": "In Progress",
+    "created_at": "2026-12-01T21:26:24",
+    "due_date": "2026-12-10",
+    "completed_at": null,
+    "estimated_minutes": 40,
+    "actual_minutes": 20,
+    "tags": [
+      "personal",
+      "backup"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "TSK-0011",
+    "title": "Team meeting follow-up",
+    "description": "Send minutes and action items",
+    "category": "Work",
+    "priority": "High",
+    "status": "Pending",
+    "created_at": "2026-12-04T21:26:24",
+    "due_date": "2026-12-05",
+    "completed_at": null,
+    "estimated_minutes": 30,
+    "actual_minutes": null,
+    "tags": [
+      "work"
+    ],
+    "notes": "Due today"
+  },
+  {
+    "id": "TSK-0012",
+    "title": "Practice coding problems",
+    "description": "Solve 3 DSA problems",
+    "category": "Study",
+    "priority": "Medium",
+    "status": "Pending",
+    "created_at": "2026-12-03T21:26:24",
+    "due_date": "2026-12-09",
+    "completed_at": null,
+    "estimated_minutes": 120,
+    "actual_minutes": null,
+    "tags": [
+      "coding"
+    ],
+    "notes": ""
+  }
+]

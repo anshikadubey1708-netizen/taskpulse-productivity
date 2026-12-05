@@ -1,0 +1,4 @@
+status,total,completed,overdue,estimated_minutes,actual_minutes,completion_rate_pct
+Completed,5,5,0,500,525,100.0
+Pending,5,0,1,345,0,0.0
+In Progress,2,0,0,160,65,0.0

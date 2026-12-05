@@ -1,0 +1,18 @@
+{
+  "generated_at":"2026-12-05T21:28:22",
+  "reference_date":"2026-12-05",
+  "total_tasks":12,
+  "completed_tasks":5,
+  "pending_tasks":5,
+  "in_progress_tasks":2,
+  "overdue_tasks":1,
+  "completion_rate_pct":41.67,
+  "on_time_completion_rate_pct":100.0,
+  "average_completion_days":5.4,
+  "total_estimated_minutes":1005,
+  "total_actual_minutes":525,
+  "average_estimated_minutes":83.75,
+  "average_actual_minutes_completed":105.0,
+  "estimation_accuracy_pct":191.43,
+  "productivity_score":72.08
+}

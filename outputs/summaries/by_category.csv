@@ -1,0 +1,7 @@
+category,total,completed,overdue,estimated_minutes,actual_minutes,completion_rate_pct
+Study,4,2,0,480,305,50.0
+Work,3,2,0,270,250,66.67
+Health,2,0,0,150,0,0.0
+Errands,1,0,1,45,0,0.0
+Finance,1,1,0,20,15,100.0
+Personal,1,0,0,40,20,0.0

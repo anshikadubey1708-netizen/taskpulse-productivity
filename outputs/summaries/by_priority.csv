@@ -1,0 +1,5 @@
+priority,total,completed,overdue,estimated_minutes,actual_minutes,completion_rate_pct
+High,4,2,0,320,225,50.0
+Medium,4,1,0,310,100,25.0
+Critical,2,1,0,270,215,50.0
+Low,2,1,1,105,50,50.0

@@ -1,0 +1,14 @@
+TASKPULSE PRODUCTIVITY SUMMARY
+========================================
+Generated at: 2026-12-05T21:28:22
+Reference date: 2026-12-05
+Total tasks: 12
+Completed: 5 | In Progress: 2 | Pending: 5
+Overdue: 1
+Completion rate: 41.67%
+On-time completion rate: 100.0%
+Average completion time: 5.4 day(s)
+Estimated minutes (total): 1005
+Actual minutes (completed, total): 525
+Estimation accuracy: 191.43%
+Productivity score: 72.08/100
