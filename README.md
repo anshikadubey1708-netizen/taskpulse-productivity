@@ -18,6 +18,7 @@ taskpulse-productivity/
   requirements.txt
   README.md
   .gitignore
+  scripts/build_report_pdf.py
   config/settings.py
   src/taskpulse/
     __init__.py
@@ -131,6 +132,16 @@ The bundled sample dataset (`data/sample_tasks.json`, 12 tasks) produces:
 - Test report (22 automated cases): [`docs/test_report.md`](docs/test_report.md)
 - Design document: [`docs/design.md`](docs/design.md)
 - Final report (PDF): [`reports/TaskPulse_Capstone_Submission.pdf`](reports/TaskPulse_Capstone_Submission.pdf)
+
+## Regenerate the Submission PDF
+`scripts/build_report_pdf.py` rebuilds the submission PDF from the live project data.
+The report body is plain black-and-white (black text, white tables, thin rules); only the
+embedded Matplotlib charts contain colour.
+
+```bash
+python scripts/build_report_pdf.py
+# writes reports/TaskPulse_Capstone_Submission.pdf
+```
 
 ## Run Tests
 ```bash
