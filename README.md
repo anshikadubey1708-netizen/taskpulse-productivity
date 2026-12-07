@@ -37,12 +37,16 @@ taskpulse-productivity/
     design.md
     test_report.md
     sample_output.md
+    submission_checklist.md
     screenshots/
+      terminal_demo_output.txt
+      error_handling_output.txt
   outputs/
-    figures/
-    summaries/
+    figures/            # 5 PNG charts
+    summaries/          # metrics JSON, CSV summaries, summary.txt
   reports/
     final_report.md
+    TaskPulse_Capstone_Submission.pdf
   tests/
     test_validators.py
     test_storage.py
@@ -51,7 +55,7 @@ taskpulse-productivity/
 ```
 
 ## Requirements
-- Python 3.10+ (tested with Python 3.11)
+- Python 3.10+ (developed and tested with Python 3.14.6)
 - Packages: `pandas`, `matplotlib`, `pytest`
 
 ## Setup
@@ -95,6 +99,38 @@ Generated outputs:
 - `outputs/summaries/` – metrics JSON, CSV summaries, `summary.txt`
 - `outputs/figures/` – PNG charts
 - `data/tasks.json` and `data/tasks.csv` – stored task records
+
+## Sample Results
+The bundled sample dataset (`data/sample_tasks.json`, 12 tasks) produces:
+
+| Metric | Value |
+|---|---|
+| Total tasks | 12 |
+| Completed / In Progress / Pending | 5 / 2 / 5 |
+| Overdue | 1 |
+| Completion rate | 41.67% |
+| On-time completion | 100.0% |
+| Average completion time | 5.4 days |
+| Estimated vs actual minutes | 1005 vs 525 |
+| Productivity score | 72.08 / 100 |
+
+## Visual Insights
+![Tasks by status](outputs/figures/tasks_by_status.png)
+
+![Tasks by category](outputs/figures/tasks_by_category.png)
+
+![Weekly completion trend](outputs/figures/weekly_completion_trend.png)
+
+![Estimated vs actual minutes](outputs/figures/estimated_vs_actual.png)
+
+![Completion by priority](outputs/figures/completion_by_priority.png)
+
+## Output Traces & Evidence
+- Terminal demo trace: [`docs/screenshots/terminal_demo_output.txt`](docs/screenshots/terminal_demo_output.txt)
+- Error-handling trace: [`docs/screenshots/error_handling_output.txt`](docs/screenshots/error_handling_output.txt)
+- Test report (22 automated cases): [`docs/test_report.md`](docs/test_report.md)
+- Design document: [`docs/design.md`](docs/design.md)
+- Final report (PDF): [`reports/TaskPulse_Capstone_Submission.pdf`](reports/TaskPulse_Capstone_Submission.pdf)
 
 ## Run Tests
 ```bash
