@@ -296,6 +296,19 @@ def figure(filename: str, caption: str, width: float = 14.0 * cm) -> KeepTogethe
     return KeepTogether([image, para(caption, "caption")])
 
 
+def screenshot(path: Path, caption: str, max_width: float = 15.0 * cm, max_height: float = 18.0 * cm) -> KeepTogether:
+    """Embed an evidence screenshot, scaled to fit the page."""
+    if not path.exists():
+        return KeepTogether([para(f"[missing screenshot: {path.name}]", "caption")])
+    iw, ih = ImageReader(str(path)).getSize()
+    width = max_width
+    height = width * (ih / iw)
+    if height > max_height:
+        height = max_height
+        width = height * (iw / ih)
+    return KeepTogether([Image(str(path), width=width, height=height), para(caption, "caption")])
+
+
 def code_block(text: str) -> Table:
     """White box with a thin rule, used for code/output excerpts."""
     cell = Preformatted(text.strip("\n"), STYLES["code"])
@@ -1019,6 +1032,21 @@ def appendix() -> list:
         s.append(para("First eight records from data/sample_tasks.csv.", "caption"))
     else:
         s.append(para("Sample file not found.", "body"))
+
+    s.append(PageBreak())
+    s += heading("Appendix B - LinkedIn Project Showcase", 1)
+    s.append(
+        para(
+            "The completed capstone project was shared on LinkedIn. The screenshot below is "
+            "included as demonstration evidence of the final submission."
+        )
+    )
+    s.append(
+        screenshot(
+            ROOT / "docs" / "screenshots" / "linkedin_post.png",
+            "Figure 6. LinkedIn showcase post for the TaskPulse capstone project.",
+        )
+    )
     return s
 
 
